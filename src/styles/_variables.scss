@@ -1,0 +1,21 @@
+@use 'sass:math';
+//Color variables
+$color-white: #fff;
+$color-black: #000;
+$color-gray: #EFEFEF;
+$color-navyBlue: #01203c;
+$color-cream: #F4F1EC;
+$color-green: #004830;
+$color-blue: #023756;
+$color-burgudny: #66001F;
+
+//Breakpoints for responsive mixins
+$grid-breakpoints: ("xs": 576px,
+  "s": 768px,
+  "m": 992px,
+  "l": 1024px,
+  "xl": 1280px);
+
+//Font variables
+$font-crimsonText: "CrimsonText";
+$font-lato: "Lato";
